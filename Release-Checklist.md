@@ -1,0 +1,3 @@
+- [ ] Update the _codeVersion_ parameter in the [model IO code](https://github.com/NCAR/wrf_hydro_nwm_public/blob/master/trunk/NDHMS/Routing/module_NWM_io_dict.F) 
+- [ ] Add notes to the appropriate section of [NEWS.md](https://github.com/NCAR/wrf_hydro_nwm_public/blob/master/NEWS.md)
+- [ ] Create release via GitHub including release notes and an updated test case
