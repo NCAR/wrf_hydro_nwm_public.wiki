@@ -1,8 +1,9 @@
 This is an example of starting a NWM branch. 
 Notes:
 1. Real semantic versioning numbers are only used for WRF-Hydro version numbers.
-2. The NWM version branch (here v5.1.x) always merges into master.
-3. Between the start of the NWM version branch and the start of the production run, no major file/namelist changes are allowed on master branch (which should increase the second digit in semantic versioning), these must be held on a feature branch (or branches) until the branch reaches production.
+1. The NWM version branch (here v5.1.x) always merges into master.
+1. Between the start of the NWM version branch and the start of the production run, no major file/namelist changes are allowed on master branch (which should increase the second digit in semantic versioning), these must be held on a feature branch (or branches) until the branch reaches production. When the NWM branch reaches production, we can reasonably expect no more major changes to the version.
+1. In the future, NWM releases and community releases should correspond, so this branch name will likely indicate a much later version than it is in this iteration.
 
 
 | Time\Branch  | v5.1.x       ->  | master | 
