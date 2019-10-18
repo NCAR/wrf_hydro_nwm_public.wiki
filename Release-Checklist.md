@@ -1,3 +1,5 @@
 - [ ] Update the _codeVersion_ parameter in the [model IO code](https://github.com/NCAR/wrf_hydro_nwm_public/blob/master/trunk/NDHMS/Routing/module_NWM_io_dict.F) 
-- [ ] Add notes to the appropriate section of [NEWS.md](https://github.com/NCAR/wrf_hydro_nwm_public/blob/master/NEWS.md)
+- [ ] Update the .version file(s)
+- [ ] Add notes to the appropriate section of [NEWS.md] - hopefully these have been added as we go as well... (https://github.com/NCAR/wrf_hydro_nwm_public/blob/master/NEWS.md)
 - [ ] Create release via GitHub including release notes and an updated test case
+- [ ] Update training Docker images to pull the appropriate release assets and code(s)
