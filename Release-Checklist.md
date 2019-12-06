@@ -1,5 +1,6 @@
-- [ ] Update user documentation
+- [ ] Update user documentation and associated tools
 - [ ] Update the .version and .nwm_version (if appropriate) file(s)
 - [ ] Add notes to the appropriate section of [NEWS.md](https://github.com/NCAR/wrf_hydro_nwm_public/blob/master/NEWS.md)
 - [ ] Create release via GitHub including release notes and an updated test case(s)
 - [ ] Update training Docker images to pull the appropriate release assets and code(s)
+- [ ] Update training lessons to accommodate changes in the new test case(s) if needed
