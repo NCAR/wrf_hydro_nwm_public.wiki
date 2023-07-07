@@ -13,7 +13,7 @@
 | Add hourly time dimension in restart files |      |      |
 
 Related issues
-- [ ] [#504](/NCAR/wrf_hydro_nwm_public/issues/#[504)](/NCAR/wrf_hydro_nwm_public/issues/)
+- [ ] [#504](/NCAR/wrf_hydro_nwm_public/issues/#504)
 
 ### Reduce Numer of Output Files
 
