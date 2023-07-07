@@ -11,7 +11,7 @@
   - Possibly Related issues
     - [#504](/NCAR/wrf_hydro_nwm_public/issues/504) Allow for forcing files with multiple time steps per file
 
-| Method                                     | Pros | Cons |
+| Method for reducing amount of input files  | Pros | Cons |
 |--------------------------------------------|------|------|
 | Add hourly time dimension in restart files |      |      |
 
@@ -25,9 +25,9 @@
     - [#448](/NCAR/wrf_hydro_nwm_public/issues/448) Time dimensions should be associated with relevant variables in point output files
     - [#627](/NCAR/wrf_hydro_nwm_public/issues/627) Restart runs: internal times in CHANOBS and CHRTOUT_DOMAIN files are incorrect
 
-| Method                                    | Pros | Cons |
-|-------------------------------------------|------|------|
-| Add hourly time dimension in output files |      |      |
+| Method for reducing amount of output files | Pros | Cons |
+|--------------------------------------------|------|------|
+| Add hourly time dimension in output files  |      |      |
 
 
 
