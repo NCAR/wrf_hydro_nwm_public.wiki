@@ -4,18 +4,19 @@
 ## Improvements
 ### Performance
 - [ ] Use more MPI Collectives for better performance
+- [ ] Look into adding Do Concurrent: are overland routing sections good candidates for this?
 
 ### Reduce number of files for file system
-#### Reduce Number of Input Files
+- [ ] Reduce Number of Input Files
 
 | Method                                     | Pros | Cons |
 |--------------------------------------------|------|------|
 | Add hourly time dimension in restart files |      |      |
 
 Possibly Related issues
-- [ ] [#504](/NCAR/wrf_hydro_nwm_public/issues/504) Allow for forcing files with multiple time steps per file
+  - [#504](/NCAR/wrf_hydro_nwm_public/issues/504) Allow for forcing files with multiple time steps per file
 
-#### Reduce Numer of Output Files
+- [ ] Reduce Numer of Output Files
 
 | Method                                    | Pros | Cons |
 |-------------------------------------------|------|------|
@@ -23,12 +24,12 @@ Possibly Related issues
 
 
 Possibly Related issues
-- [ ] [#481](/NCAR/wrf_hydro_nwm_public/issues/481) Add infrastructure to support flexibility for hydro output frequencies
-- [ ] [#103](/NCAR/wrf_hydro_nwm_public/issues/103) Add separate rtout frequency to hydro.namelist options
-- [ ] [#229](/NCAR/wrf_hydro_nwm_public/issues/229) Expand restart frequency options beyond hourly and monthly
-- [ ] [#301](/NCAR/wrf_hydro_nwm_public/issues/301) LDASOUT at init time
-- [ ] [#448](/NCAR/wrf_hydro_nwm_public/issues/448) Time dimensions should be associated with relevant variables in point output files
-- [ ] [#627](/NCAR/wrf_hydro_nwm_public/issues/627) Restart runs: internal times in CHANOBS and CHRTOUT_DOMAIN files are incorrect
+  - [#481](/NCAR/wrf_hydro_nwm_public/issues/481) Add infrastructure to support flexibility for hydro output frequencies
+  - [#103](/NCAR/wrf_hydro_nwm_public/issues/103) Add separate rtout frequency to hydro.namelist options
+  - [#229](/NCAR/wrf_hydro_nwm_public/issues/229) Expand restart frequency options beyond hourly and monthly
+  - [#301](/NCAR/wrf_hydro_nwm_public/issues/301) LDASOUT at init time
+  - [#448](/NCAR/wrf_hydro_nwm_public/issues/448) Time dimensions should be associated with relevant variables in point output files
+  - [#627](/NCAR/wrf_hydro_nwm_public/issues/627) Restart runs: internal times in CHANOBS and CHRTOUT_DOMAIN files are incorrect
 
 ## Bugs
 - [ ] with Cray compiler `-O3` breaks wrf-hydro
