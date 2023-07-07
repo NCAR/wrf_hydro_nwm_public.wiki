@@ -13,7 +13,7 @@
 | Add hourly time dimension in restart files |      |      |
 
 Related issues
-- [ ] [#504](/NCAR/wrf_hydro_nwm_public/issues/#504)
+- [ ] [#504](/NCAR/wrf_hydro_nwm_public/issues/504)
 
 ### Reduce Numer of Output Files
 
@@ -23,12 +23,12 @@ Related issues
 
 
 Related issues
-- [ ] [#481](/NCAR/wrf_hydro_nwm_public/issues/#481)
-- [ ] [#103](/NCAR/wrf_hydro_nwm_public/issues/#103)
-- [ ] [#229](/NCAR/wrf_hydro_nwm_public/issues/#229)
-- [ ] [#301](/NCAR/wrf_hydro_nwm_public/issues/#301)
-- [ ] [#448](/NCAR/wrf_hydro_nwm_public/issues/#448)
-- [ ] [#627](/NCAR/wrf_hydro_nwm_public/issues/#627)
+- [ ] [#481](/NCAR/wrf_hydro_nwm_public/issues/481)
+- [ ] [#103](/NCAR/wrf_hydro_nwm_public/issues/103)
+- [ ] [#229](/NCAR/wrf_hydro_nwm_public/issues/229)
+- [ ] [#301](/NCAR/wrf_hydro_nwm_public/issues/301)
+- [ ] [#448](/NCAR/wrf_hydro_nwm_public/issues/448)
+- [ ] [#627](/NCAR/wrf_hydro_nwm_public/issues/627)
 
 ## Bugs
 - [ ] with Cray compiler `-O3` breaks wrf-hydro
