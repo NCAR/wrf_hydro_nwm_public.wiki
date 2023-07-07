@@ -7,20 +7,20 @@
 
 ## Reduce number of files for file system
 ### Reduce Number of Input Files
-|--------|------|------|
-| Method | Pros | Cons |
-|--------|------|------|
-|        |      |      |
-|--------|------|------|
+
+| Method                                     | Pros | Cons |
+|--------------------------------------------|------|------|
+| Add hourly time dimension in restart files |      |      |
+
 Related issues
 - [ ] #504
 
 ### Reduce Numer of Output Files
-|--------|------|------|
-| Method | Pros | Cons |
-|--------|------|------|
-|        |      |      |
-|--------|------|------|
+
+| Method                                    | Pros | Cons |
+|-------------------------------------------|------|------|
+| Add hourly time dimension in output files |      |      |
+
 
 Related issues
 - [ ] #481
