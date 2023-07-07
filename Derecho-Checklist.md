@@ -1,12 +1,12 @@
-# Derecho Checklist
 [Derecho](https://arc.ucar.edu/knowledge_base/131596384 "Derecho") is the upcoming HPC cluster and there will need to be changes to WRF-Hydro to prepare for optimal performance.
 [Gust](https://arc.ucar.edu/knowledge_base/98926612 "Gust Wiki"), a small test system designed to prototype Derecho, can be used for testing.
 
-## Performance
+## Improvements
+### Performance
 - [ ] Use more MPI Collectives for better performance
 
-## Reduce number of files for file system
-### Reduce Number of Input Files
+### Reduce number of files for file system
+#### Reduce Number of Input Files
 
 | Method                                     | Pros | Cons |
 |--------------------------------------------|------|------|
@@ -15,7 +15,7 @@
 Possibly Related issues
 - [ ] [#504](/NCAR/wrf_hydro_nwm_public/issues/504) Allow for forcing files with multiple time steps per file
 
-### Reduce Numer of Output Files
+#### Reduce Numer of Output Files
 
 | Method                                    | Pros | Cons |
 |-------------------------------------------|------|------|
