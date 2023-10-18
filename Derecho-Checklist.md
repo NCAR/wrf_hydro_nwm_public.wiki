@@ -16,7 +16,7 @@
 | Add hourly time dimension in restart files |      |      |
 
 
-- [ ] Reduce Numer of Output Files
+- [ ] Reduce Number of Output Files
   - Possibly Related issues
     - [#481](/NCAR/wrf_hydro_nwm_public/issues/481) Add infrastructure to support flexibility for hydro output frequencies
     - [#103](/NCAR/wrf_hydro_nwm_public/issues/103) Add separate rtout frequency to hydro.namelist options
