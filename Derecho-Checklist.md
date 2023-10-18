@@ -1,5 +1,4 @@
-[Derecho](https://arc.ucar.edu/knowledge_base/131596384 "Derecho") is the upcoming HPC cluster and there will need to be changes to WRF-Hydro to prepare for optimal performance.
-[Gust](https://arc.ucar.edu/knowledge_base/98926612 "Gust Wiki"), a small test system designed to prototype Derecho, can be used for testing.
+[Derecho](https://arc.ucar.edu/knowledge_base/131596384 "Derecho") is the HPC cluster and there are some changes to WRF-Hydro that will help improve performance.
 
 ## Improvements
 ### Performance
