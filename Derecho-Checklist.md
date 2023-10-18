@@ -1,4 +1,4 @@
-[Derecho](https://arc.ucar.edu/knowledge_base/131596384 "Derecho") is the HPC cluster and there are some changes to WRF-Hydro that will help improve performance.
+[Derecho](https://arc.ucar.edu/knowledge_base/131596384 "Derecho") is the new HPC cluster and there are some changes to WRF-Hydro that will help improve performance.
 
 ## Improvements
 ### Performance
