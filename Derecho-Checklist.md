@@ -3,7 +3,7 @@
 
 ## Improvements
 ### Performance
-- [ ] Use more MPI Collectives for better performance
+- [X] Use more MPI Collectives for better performance
 - [ ] Look into adding Do Concurrent: are overland routing sections good candidates for this?
 
 ### Reduce number of files for file system
